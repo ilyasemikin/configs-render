@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "configs-render"
+version = "0.1.0"
+description = "Render JSON, TOML and text configuration from container environment variables"
+requires-python = ">=3.11"
+dependencies = ["tomli-w==1.2.0"]
+
+[project.scripts]
+configs-render = "configs_render.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

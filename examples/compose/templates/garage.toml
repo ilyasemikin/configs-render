@@ -1,0 +1,5 @@
+rpc_secret = "${RPC_SECRET}"
+replication_factor = 1
+
+[s3_api]
+api_bind_addr = "[::]:3900"

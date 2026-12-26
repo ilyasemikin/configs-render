@@ -1,0 +1,13 @@
+services:
+  configs-render:
+    image: ghcr.io/${CONFIGS_RENDER_OWNER:?Set CONFIGS_RENDER_OWNER}/configs-render:0.1.0
+    environment:
+      API_TOKEN: ${API_TOKEN:?Set API_TOKEN}
+      PUBLIC_URL: ${PUBLIC_URL:?Set PUBLIC_URL}
+      RPC_SECRET: ${RPC_SECRET:?Set RPC_SECRET}
+      HEALTH_URL: ${HEALTH_URL:?Set HEALTH_URL}
+    volumes:
+      - ./render.json:/work/render.json:ro
+      - ./templates:/work/templates:ro
+      - ./configs:/work/configs
+    restart: "no"

@@ -1,0 +1,6 @@
+**
+!source/
+!source/pyproject.toml
+!source/src/
+!source/src/configs_render/
+!source/src/configs_render/*.py

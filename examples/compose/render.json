@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "template": "templates/appsettings.json",
+      "output": "configs/appsettings.json",
+      "format": "json",
+      "variables": ["API_TOKEN", "PUBLIC_URL"]
+    },
+    {
+      "template": "templates/garage.toml",
+      "output": "configs/garage.toml",
+      "format": "toml",
+      "variables": ["RPC_SECRET"]
+    },
+    {
+      "template": "templates/healthcheck.sh",
+      "output": "configs/healthcheck.sh",
+      "format": "text",
+      "variables": ["HEALTH_URL"]
+    }
+  ]
+}
