@@ -3,7 +3,7 @@ name: CI and container release
 on:
   pull_request:
   push:
-    branches: [main]
+    branches: [master]
     tags: ['v*']
   workflow_dispatch:
 
